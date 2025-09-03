@@ -1,0 +1,30 @@
+RewriteEngine On
+RewriteBase /
+
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^$ index.php [L]
+RewriteRule ^registration$ registration.php [L]
+RewriteRule ^signin$ signin.php [L]
+
+RewriteRule ^home/newevent$ main/new_event.php [L]
+RewriteRule ^home/addevent$ main/functions/add_event.php [L]
+
+RewriteRule ^home/newquiz$ main/new_quiz.php [L]
+RewriteRule ^home/addquiz$ main/functions/add_quiz.php [L]
+
+RewriteRule ^home/about$ main/about.php [L]
+
+RewriteRule ^home$ main/home.php [L]
+RewriteRule ^home/travel$ main/travel.php [L]
+
+RewriteRule ^home/resulttravel$ main/functions/travel_output.php [L]
+RewriteRule ^home/alltravel$ main/alltravel.php [L]
+
+RewriteRule ^home/allquiz$ main/allquiz.php [L]
+RewriteRule ^home/passingquiz$ main/passing_quiz.php [L]
+RewriteRule ^home/resultquiz$ main/functions/result_quiz.php [L]
+
+RewriteRule ^account$ main/account.php [L]
+# RewriteRule ^about$ about.php [L]
+# RewriteRule ^home$ home.php [L]
